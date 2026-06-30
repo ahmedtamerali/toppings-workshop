@@ -15,12 +15,18 @@ body {
 .stop-watch-body {
   border-radius: 20px;
   background-color: #fff;
-  padding: 20px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
   aspect-ratio: 1/1;
   width: 400px;
   display: grid;
   grid-template-rows: 1fr 3fr 1fr;
+}
+
+main h1{
+  animation: key1 2s ease-in-out ;
+  font-size: 2rem;
+  margin-top: 1rem;
 }
 
 h1, p{
@@ -55,4 +61,16 @@ h1, p{
 .btn:hover{
   background-color: #107bed;
   cursor: pointer;
+}
+
+@keyframes key1{
+  0%{
+    transform: scale(1);
+  }
+  50%{
+    transform: scale(1.1);
+  }
+  100%{
+    transform: scale(1);
+  }
 }
